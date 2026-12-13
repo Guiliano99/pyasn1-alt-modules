@@ -13,6 +13,7 @@ Revision 0.4.11, released XX-XXX-202X
 - Updated RFC10002 comments to show Errata 9155 is already addressed
 - Added RFC10089 for STIR OCSP Telephone Number Query Extension
 - Updated the test for RFC9908 for Errata 9383
+- Corrected RFC8418 for the dhSinglePass-stdDH-sha{256,384,512}kdf-scheme OIDs, which are now taken from RFC5753
 
 Revision 0.4.10, released 13-APR-2026
 -------------------------------------
